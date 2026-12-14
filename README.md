@@ -25,8 +25,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Solution](https://maishamir.github.io/stats-preview-card/)
-- Live Site URL: [Live](https://github.com/maishamir/stats-preview-card)
+- Solution URL: [Solution](https://github.com/maishamir/stats-preview-card)
+- Live Site URL: [Live](https://maishamir.github.io/stats-preview-card/) 
 
 ## My process
 
@@ -40,10 +40,6 @@ Users should be able to:
 - [TailwindCSS](https://tailwindcss.com/docs/installation/using-vite)
 
 ### What I learned
-
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
-
-To see how you can add code snippets, see below:
 
 ```html
 <!-- Stops the need for setting border radius on different components at each breakpoint -->
